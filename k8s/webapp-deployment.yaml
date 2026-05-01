@@ -15,6 +15,7 @@ spec:
       containers:
         - name: helloworld
           image: parekhs3/helloworld:latest
+          imagePullPolicy: Never
           ports:
             - containerPort: 8080
           env:
